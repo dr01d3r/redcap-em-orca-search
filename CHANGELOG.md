@@ -1,3 +1,7 @@
+## 3.0.6
+
+- Security fixes: Updated some dependencies to address security vulnerabilities
+
 ## 3.0.5
 
 - Bug fix: Fixed an issue where the configuration page would not load properly if you deleted a field in your project that was configured as a search or display field.
